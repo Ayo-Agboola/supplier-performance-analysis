@@ -202,5 +202,3 @@ The generated datasets will be checked against the following conditions before a
 | Order status | Only the agreed order status values may be used. |
 | Delivery consistency | Delivered and partially delivered lines must have a delivery date. Pending and cancelled lines must not have a delivery date. |
 | Quantity consistency | Delivered lines must have received the full quantity ordered. Partially delivered lines must have received more than zero but less than the quantity ordered. Pending and cancelled lines must have zero quantities received and rejected. |
-
-Any records that fail these checks will be investigated and corrected during the data cleaning stage.
