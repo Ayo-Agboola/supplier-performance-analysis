@@ -34,19 +34,35 @@ The suppliers dataset will contain the identifying information and agreed delive
 | promised_lead_time_days | Integer | Number of calendar days the supplier agrees to take from the order date to the promised delivery date. | Supports the assessment of delivery commitments. |
 | is_active | Boolean | Indicates whether the supplier is currently active in the simulated supplier records. | Provides information about supplier status. |
 
-## 4. Products Dataset
+### 4. Products Dataset
 
-The products dataset will contain the identifying information and reference procurement cost for each product.
+The products dataset contains 30 fictional products commonly used in engineering operations within the energy and oil and gas sector. The products are grouped into five procurement categories: Electrical Materials, Safety Equipment and PPE, Steel and Iron Materials, Welding and Fabrication Consumables, and Mechanical and Piping Components.
 
-| Field | Data type | Description | Analytical relevance |
-|---|---|---|---|
-| product_id | String | Unique identification code assigned to each product. | Links products to purchase order records. |
-| product_name | String | Name assigned to the product. | Identifies products during analysis. |
-| category | String | Classification of the product into a product category. | Supports expenditure and price analysis by category. |
-| unit | String | Unit of measurement used when purchasing the product, such as pieces, bags, litres or cartons. | Ensures quantities are interpreted correctly. |
-| standard_cost | Decimal | Reference procurement cost per unit assigned to the product for the analysis period. | Provides a benchmark for examining actual purchase prices. |
+Each product has a unique identifier, technical specification, unit of measurement and standard reference cost.
 
-The standard cost is a reference value used for analytical comparison. It is not a selling price, and it does not represent the actual price paid to every supplier. Actual purchase prices will be recorded separately in the purchase order dataset.
+| Field | Description |
+|---|---|
+| `product_id` | Unique identifier assigned to each product. |
+| `product_name` | Name of the product. |
+| `category` | Procurement category to which the product belongs. |
+| `specification` | Technical description, grade, size or other relevant product characteristics. |
+| `unit` | Unit of measurement used for procurement, such as piece, metre, kilogram, tonne or length. |
+| `standard_cost` | Reference procurement cost per unit, expressed in Nigerian Naira (NGN). |
+
+**Product Categories**
+
+1. Electrical Materials
+2. Safety Equipment and PPE
+3. Steel and Iron Materials
+4. Welding and Fabrication Consumables
+5. Mechanical and Piping Components
+
+**Data considerations**
+
+- Product specifications will be defined to support meaningful comparisons of purchase prices across suppliers.
+- Products must have consistent units of measurement to ensure valid price comparisons.
+- The standard cost serves as a reference value and does not represent the actual purchase price paid to a supplier.
+- All product records are simulated for this project and do not represent actual procurement records from any company.
 
 ## 5. Purchase Orders Dataset
 
