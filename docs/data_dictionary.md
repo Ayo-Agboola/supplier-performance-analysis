@@ -4,27 +4,27 @@
 
 This defines the structure, fields, relationships and business rules for the simulated procurement dataset used in the Supplier Performance and Procurement Cost Analysis project.
 
-The dataset will contain information about suppliers, products and purchase order lines. It will support the analysis of procurement expenditure, supplier price differences, delivery performance, order fulfilment and product quality.
+The datasets contain information about suppliers, products and purchase order lines. They support the analysis of procurement expenditure, supplier price differences, delivery performance, order fulfilment and product quality.
 
-The data will be generated programmatically using Python. It is simulated data and does not represent the actual procurement records of any organisation.
+The data was generated programmatically using Python. It is simulated and does not represent the actual procurement records of any organisation.
 
 ## 2. Data Coverage and Structure
 
-The proposed dataset will cover the period from January 2025 to December 2026, with all financial values represented in Nigerian Naira (NGN).
+The dataset covers the period from January 2025 to December 2026, with all financial values represented in Nigerian Naira (NGN).
 
-The data will be organised into three CSV files:
+The data is organised into three CSV files:
 
-| Dataset | Proposed number of records | Description |
+| Dataset | Number of records | Description |
 |---|---:|---|
 | Suppliers | 8 | Supplier information and agreed delivery lead times. |
 | Products | 30 | Product descriptions, categories and reference costs. |
-| Purchase Orders | Approximately 2,000 | Individual product lines purchased from suppliers. |
+| Purchase Orders | 2,000 | Individual product lines purchased from suppliers. |
 
 Each purchase order record will represent one product line on a purchase order. A purchase order may contain more than one product line, but each line will have one supplier, one product and one final delivery outcome.
 
 ## 3. Suppliers Dataset
 
-The suppliers dataset will contain the identifying information and agreed delivery lead time for each supplier.
+The suppliers dataset contains the identifying information and agreed delivery lead time for each supplier.
 
 | Field | Data type | Description | Analytical relevance |
 |---|---|---|---|
@@ -98,7 +98,7 @@ The suppliers and products datasets will each have a one-to-many relationship wi
 
 ## 7. Business Rules and Data Assumptions
 
-The following rules will guide the creation and interpretation of the simulated data.
+The following rules guided the creation and interpretation of the simulated data.
 
 ### 7.1 Delivery records
 
@@ -158,13 +158,13 @@ The following order statuses will be used:
 
 The status will be consistent with the quantities and delivery date recorded for each purchase order line.
 
-## 8. Proposed Performance Measures
+## 8. Performance Measures
 
 The following measures will be calculated during the analysis rather than stored as original fields in the CSV files.
 
 ### 8.1 On-time delivery rate
 
-`On-time delivery rate = (Number of eligible delivered lines delivered on or before the promised date / Total eligible delivered lines) * 100`
+`On-time delivery rate = (Number of eligible delivered lines delivered on or before the promised date / Total eligible completed lines) * 100`
 
 Only delivered and partially delivered lines with valid delivery dates will be included. Pending and cancelled lines will be excluded.
 
@@ -178,6 +178,8 @@ The supplier-level fulfilment rate will be calculated as the average line fulfil
 
 This approach avoids adding quantities measured in different units. It also allows the analysis to compare how consistently suppliers fulfil the quantities requested.
 
+Each eligible purchase order line contributes equally to the supplier-level average, regardless of the quantity ordered. This means the measure reflects the average line-level fulfilment performance rather than the proportion of total quantities received.
+
 ### 8.3 Rejection rate
 
 The rejection rate will be calculated for each purchase order line where goods have been received:
@@ -189,6 +191,8 @@ The supplier-level rejection rate will be calculated as the average line rejecti
 Lines with no goods received will be excluded from this calculation because a rejection rate cannot be calculated without a received quantity.
 
 This approach avoids combining quantities of different products and units of measurement. The number of eligible lines will also be considered when interpreting supplier performance.
+
+Each eligible purchase order line contributes equally to the supplier-level average, regardless of the quantity received. The measure therefore reflects the average line-level rejection rate rather than the proportion of all received quantities rejected.
 
 ### 8.4 Accepted procurement value
 
@@ -202,7 +206,7 @@ The unit prices of the same product will be compared across suppliers. The analy
 
 ## 9. Data Quality and Validation Rules
 
-The generated datasets will be checked against the following conditions before analysis begins.
+The generated datasets were checked against the following conditions before export.
 
 | Area | Validation rule |
 |---|---|

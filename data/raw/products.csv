@@ -1,0 +1,31 @@
+product_id,product_name,category,specification,unit,standard_cost
+PRD001,Armoured Electrical Cable,Electrical Materials,"Copper, XLPE/SWA/PVC, 4-core, 16mm2",Metre,18500
+PRD002,Electrical Cable,Electrical Materials,"Copper, PVC insulated, 2.5mm2",Metre,1200
+PRD003,Cable Gland,Electrical Materials,"Double compression, brass, 25mm",Piece,8500
+PRD004,Cable Tray,Electrical Materials,"Hot-dip galvanised, 300mm x 50mm",3-metre length,32000
+PRD005,Industrial Circuit Breaker,Electrical Materials,"3-pole, 100A, 415V",Piece,85000
+PRD006,Industrial Junction Box,Electrical Materials,"Weatherproof, IP66, aluminium",Piece,48000
+PRD007,Safety Helmet,Safety Equipment and PPE,"Industrial hard hat, adjustable suspension",Piece,18000
+PRD008,Safety Boots,Safety Equipment and PPE,"Steel toe cap, oil-resistant sole",Pair,45000
+PRD009,Protective Coveralls,Safety Equipment and PPE,Flame-resistant industrial coverall,Piece,65000
+PRD010,Safety Gloves,Safety Equipment and PPE,Cut-resistant industrial gloves,Pair,12000
+PRD011,Safety Goggles,Safety Equipment and PPE,"Impact-resistant, anti-fog",Piece,9500
+PRD012,Carbon Steel Pipe,Steel and Iron Materials,"API 5L Grade B, 4-inch, Schedule 40",6-metre length,285000
+PRD013,Carbon Steel Pipe,Steel and Iron Materials,"API 5L Grade B, 6-inch, Schedule 40",6-metre length,420000
+PRD014,Steel Plate,Steel and Iron Materials,"ASTM A36, 10mm, 1.5m x 6m",Sheet,680000
+PRD015,Steel Plate,Steel and Iron Materials,"ASTM A36, 6mm, 1.5m x 6m",Sheet,410000
+PRD016,Mild Steel Angle Bar,Steel and Iron Materials,50mm x 50mm x 5mm,6-metre length,48000
+PRD017,Mild Steel Flat Bar,Steel and Iron Materials,50mm x 6mm,6-metre length,35000
+PRD018,Mild Steel Channel,Steel and Iron Materials,100mm standard section,6-metre length,95000
+PRD019,Welding Electrodes,Welding and Fabrication Consumables,"AWS E6013, 3.2mm",Kilogram,8500
+PRD020,Welding Electrodes,Welding and Fabrication Consumables,"AWS E7018, 3.2mm",Kilogram,12500
+PRD021,MIG Welding Wire,Welding and Fabrication Consumables,"ER70S-6, 1.0mm",Kilogram,15000
+PRD022,Grinding Disc,Welding and Fabrication Consumables,115mm x 6mm,Piece,3500
+PRD023,Cutting Disc,Welding and Fabrication Consumables,115mm x 1.0mm,Piece,2000
+PRD024,Welding Cable,Welding and Fabrication Consumables,"Heavy-duty flexible copper cable, 35mm2",Metre,12000
+PRD025,Ball Valve,Mechanical and Piping Components,"4-inch, carbon steel, Class 150",Piece,380000
+PRD026,Gate Valve,Mechanical and Piping Components,"4-inch, cast steel, Class 150",Piece,450000
+PRD027,Weld Neck Flange,Mechanical and Piping Components,"4-inch, Class 150, ASTM A105",Piece,95000
+PRD028,Spiral Wound Gasket,Mechanical and Piping Components,"4-inch, Class 150",Piece,18000
+PRD029,Hexagonal Bolts and Nuts,Mechanical and Piping Components,"M16, high-tensile steel",Set,4500
+PRD030,Pipe Elbow,Mechanical and Piping Components,"4-inch, 90-degree, carbon steel, Schedule 40",Piece,42000

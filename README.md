@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project examines procurement records to evaluate supplier performance and identify opportunities for better procurement decisions.
+This project examines simulated procurement records to evaluate supplier performance and identify opportunities for better procurement decisions.
 
 Using Python, the analysis focuses on procurement expenditure, supplier pricing, delivery performance, order fulfilment and product quality.
 
@@ -58,8 +58,8 @@ Inventory management, sales forecasting and automated stock replenishment are ou
 The project follows these stages:
 
 1. Problem definition.
-2. Data collection.
-3. Data cleaning.
+2. Data generation.
+3. Data validation and cleaning.
 4. Data analysis.
 5. Data visualisation.
 6. Insight generation.
@@ -68,4 +68,4 @@ The project follows these stages:
 
 ## Note
 
-The project will use simulated procurement data created for analytical and educational purposes. The dataset does not represent the actual records or performance of any organisation.
+The project uses simulated procurement data created for analytical and educational purposes. The dataset does not represent the actual records or performance of any organisation.
