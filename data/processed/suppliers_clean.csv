@@ -1,0 +1,9 @@
+supplier_id,supplier_name,city,promised_lead_time_days,is_active
+SUP001,PrimeSource Ventures,Lagos,5,True
+SUP002,Apex Industrial Supplies,Ibadan,7,True
+SUP003,Sterling Procurement Services,Ogun,6,True
+SUP004,Meridian Technical Supplies,Port Harcourt,8,True
+SUP005,BluePeak Enterprises,Kano,10,True
+SUP006,Crestline Materials,Lagos,5,True
+SUP007,Oakbridge Industrial Solutions,Abuja,7,True
+SUP008,Vertex Supply Partners,Ibadan,6,True
